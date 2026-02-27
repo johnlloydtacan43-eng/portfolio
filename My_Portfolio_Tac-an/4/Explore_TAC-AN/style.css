@@ -1,0 +1,84 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #1a1a2e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Courier New', monospace;
+  color: #eee;
+}
+
+h1 {
+  font-size: 2rem;
+  letter-spacing: 6px;
+  color: #4ade80;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+#scoreboard {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 14px;
+  font-size: 1rem;
+  letter-spacing: 2px;
+}
+
+#scoreboard span { color: #4ade80; font-weight: bold; }
+
+#game-container {
+  position: relative;
+  border: 3px solid #4ade80;
+  box-shadow: 0 0 20px #4ade8066;
+}
+
+canvas {
+  display: block;
+  background: #0f0f23;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.75);
+  gap: 16px;
+}
+
+#overlay h2 {
+  font-size: 1.8rem;
+  color: #f87171;
+  letter-spacing: 4px;
+}
+
+#overlay p { color: #aaa; font-size: 0.9rem; letter-spacing: 1px; }
+
+#startBtn {
+  margin-top: 8px;
+  padding: 10px 30px;
+  background: #4ade80;
+  color: #0f0f23;
+  border: none;
+  font-family: 'Courier New', monospace;
+  font-size: 1rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+#startBtn:hover { background: #22c55e; }
+
+#controls {
+  margin-top: 16px;
+  font-size: 0.75rem;
+  color: #555;
+  letter-spacing: 1px;
+}

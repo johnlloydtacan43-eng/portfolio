@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>John Lloyd H. Tac‑an | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <div class="brand">John Lloyd Tac‑an</div>
+    <nav id="nav-menu" class="nav-menu">
+      <a href="#hero">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#explore">Explore</a>
+    </nav>
+    <button id="menu-button" class="menu-button" aria-label="Toggle navigation">&#9776;</button>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</header>
+<main>
+  <section id="hero" class="hero title-hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Hi, I'm John Lloyd</h1>
+        <p class="hero-subtitle" id="typed-subtitle"></p>
+      </div>
+    </div>
+  </section>
+  <section id="personal" class="personal-info fade-in">
+    <div class="personal-card container">
+      <h1>Personal Information</h1>
+      <div class="info">
+        <p><strong>Name:</strong> John Lloyd H. Tac‑an</p>
+        <p><strong>Age:</strong> 20</p>
+        <p><strong>Address:</strong> Oroquieta City, Misamis Occidental</p>
+        <p><strong>Course:</strong> BSIT</p>
+        <p><strong>Email:</strong> johnlloydtac-an432@gmail.com</p>
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="skills fade-in">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <div class="skill"><span>HTML</span><div class="skill-bar"><div class="skill-level" data-level="40"></div></div></div>
+      <div class="skill"><span>CSS</span><div class="skill-bar"><div class="skill-level" data-level="30"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="skill-bar"><div class="skill-level" data-level="20"></div></div></div>
+    </div>
+  </section>
+  <section id="projects" class="projects fade-in">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Portfolio v1</h3>
+        <p>Initial HTML/CSS version</p>
+        <a href="1/IT223_TAC-AN/index.html" target="_blank" class="btn btn-outline">View</a>
+      </div>
+      <div class="project-card">
+        <h3>Profile Card</h3>
+        <p>Interactive profile component</p>
+        <a href="2/PROFILE-CARD_TAC-AN/index.html" target="_blank" class="btn btn-outline">View</a>
+      </div>
+      <div class="project-card">
+        <h3>To‑Do List</h3>
+        <p>Simple JS task manager</p>
+        <a href="3/To do listlab.TAC_AN_2C/index.html" target="_blank" class="btn btn-outline">View</a>
+      </div>
+    </div>
+  </section>
+  <section id="explore" class="explore fade-in">
+    <h2>Explore More</h2>
+    <p>If you'd like to know more about me, click the button below.</p>
+    <button class="btn btn-outline" onclick="exploreMore()">Explore More</button>
+  </section>
+</main>
+<footer>
+  <p>© 2026 John Lloyd H. Tac‑an | All Rights Reserved</p>
+ 
+</footer>
+<button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
